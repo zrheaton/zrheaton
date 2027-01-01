@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="245" viewBox="0 0 1140 245" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif">
+<title id="title">PoliticalStone LLC</title><desc id="desc">Founder and developer. More than 800 public officials across more than 200 pages. Business founded in 2020 and since retired.</desc>
+<rect width="1140" height="245" rx="16" fill="#faf7ff"/>
+<rect x="0" y="0" width="1140" height="245" rx="15" fill="#faf7ff" stroke="#d7c3e7" stroke-width="3"/>
+<rect x="35" y="37" width="170" height="170" rx="85" fill="#632278"/>
+<path d="M62 101L120 65L178 101Z" fill="#fff" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M73 110H167M73 156H167M65 166H175" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M85 119v27" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M108 119v27" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M132 119v27" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M155 119v27" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="235" y="117" font-family="Georgia, DejaVu Serif, serif" font-weight="bold" font-size="51" letter-spacing="-2" fill="#512060">PoliticalStone</text>
+<text x="641" y="116" font-size="25" font-weight="700" fill="#763f83" letter-spacing="1">LLC</text>
+<text x="239" y="164" font-size="19" font-weight="700" fill="#6c3881" letter-spacing="2">FOUNDER &amp; DEVELOPER</text>
+<path d="M751 45v155" fill="none" stroke="#d5bce1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="860" y="121" font-size="51" font-weight="700" fill="#57216e" text-anchor="middle">800+</text>
+<text x="860" y="163" font-size="24" font-weight="400" fill="#6c3881" text-anchor="middle">officials</text>
+<text x="1032" y="121" font-size="51" font-weight="700" fill="#57216e" text-anchor="middle">200+</text>
+<text x="1032" y="163" font-size="24" font-weight="400" fill="#6c3881" text-anchor="middle">pages</text>
+</svg>
