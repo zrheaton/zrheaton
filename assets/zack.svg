@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif">
+<title id="title">Zack Heaton · Denver, Colorado</title><desc id="desc">Father. Husband. Teammate. A globe, mountains and connected points represent travel and working together.</desc>
+<rect width="1200" height="300" rx="16" fill="#311153"/>
+<defs><linearGradient id="sky" x2="1" y2="0.2"><stop stop-color="#37174f"/><stop offset=".6" stop-color="#582582"/><stop offset="1" stop-color="#783ca1"/></linearGradient><clipPath id="ed"><rect width="1200" height="300" rx="16"/></clipPath></defs><g clip-path="url(#ed)">
+<rect x="0" y="0" width="1200" height="300" rx="8" fill="url(#sky)"/>
+<g transform="translate(967 189) scale(1)">
+<circle cx="0" cy="0" r="156" fill="#70349a" stroke="#b692df" stroke-width="2"/>
+<g transform="rotate(-19)">
+<ellipse cx="0" cy="0" rx="48" ry="156" fill="none" stroke="#a276cd" stroke-width="1.6"/>
+<ellipse cx="0" cy="0" rx="95" ry="156" fill="none" stroke="#a276cd" stroke-width="1.6"/>
+<ellipse cx="0" cy="0" rx="132" ry="156" fill="none" stroke="#a276cd" stroke-width="1.6"/>
+<path d="M-104.30723848324239 -116Q0 -76.56 104.30723848324239 -116" fill="none" stroke="#a276cd" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-135.09996299037243 -78Q0 -51.480000000000004 135.09996299037243 -78" fill="none" stroke="#a276cd" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-151.04635050208927 -39Q0 -25.740000000000002 151.04635050208927 -39" fill="none" stroke="#a276cd" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-156.0 0Q0 0.0 156.0 0" fill="none" stroke="#a276cd" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-151.04635050208927 39Q0 25.740000000000002 151.04635050208927 39" fill="none" stroke="#a276cd" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-135.09996299037243 78Q0 51.480000000000004 135.09996299037243 78" fill="none" stroke="#a276cd" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-104.30723848324239 116Q0 76.56 104.30723848324239 116" fill="none" stroke="#a276cd" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<path d="M666 213 Q735 18 878 117 T1062 105 T1210 54" fill="none" stroke="#e4d5fc" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 10"/>
+<circle cx="878" cy="117" r="13" fill="#d7b8ff" stroke="none" stroke-width="0"/>
+<circle cx="878" cy="117" r="7" fill="white" stroke="#592985" stroke-width="3"/>
+<circle cx="1062" cy="105" r="13" fill="#d7b8ff" stroke="none" stroke-width="0"/>
+<circle cx="1062" cy="105" r="7" fill="white" stroke="#592985" stroke-width="3"/>
+<circle cx="735" cy="108" r="13" fill="#d7b8ff" stroke="none" stroke-width="0"/>
+<circle cx="735" cy="108" r="7" fill="white" stroke="#592985" stroke-width="3"/>
+<path d="M764 45h10m-5 -5v10" fill="none" stroke="#d9bff4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1137 141h10m-5 -5v10" fill="none" stroke="#d9bff4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M657 85h10m-5 -5v10" fill="none" stroke="#d9bff4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1108 31h10m-5 -5v10" fill="none" stroke="#d9bff4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M796 176h10m-5 -5v10" fill="none" stroke="#d9bff4" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M414 300L624 240L730 189L790 226L931 129L994 172L1030 146L1210 256V302Z" fill="#b399db" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M724 271L931 129L875 198L913 184L826 272Z" fill="#e8dcfa" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M1030 146L1115 199L1045 174L1023 181Z" fill="#f1e6ff" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M518 302L774 227L827 242L932 188L981 204L1097 148L1210 215V304Z" fill="#52277c" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M1097 148L1167 190L1098 170L1074 178Z" fill="#bea6dd" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M453 305L650 279L768 265L896 228L962 244L1045 220L1091 223L1200 190V301Z" fill="#32134e" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+</g>
+<text x="56" y="66" font-size="20" font-weight="700" fill="#e4ccff" letter-spacing="3">DENVER, COLORADO</text>
+<text x="50" y="164" font-size="88" font-weight="700" fill="#fff" letter-spacing="-3">Zack Heaton</text>
+<text x="56" y="231" font-size="36" font-weight="400" fill="#f5ecff">Father.  Husband.  Teammate.</text>
+</svg>
